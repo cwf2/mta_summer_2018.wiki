@@ -1,0 +1,13 @@
+## Latin Intertextuality
+
+## Epic Type Scenes
+
+## Digital Classics
+
+- Chaudhuri, P, Dexter, J.P. and Bonilla Lopez, J.A. (2015) [Strings, Triangles, and Go-betweens: Intertextual Approaches to Silius’ Carthaginian Debates](https://journals.openedition.org/dictynna/1156) Dictynna **12**.
+
+## Natural Language Processing
+
+- [Gensim: Tutorial](https://radimrehurek.com/gensim/tutorial.html)
+
+- Shperber, [A gentle introduction to Doc2Vec](https://medium.com/scaleabout/a-gentle-introduction-to-doc2vec-db3e8c0cce5e)
