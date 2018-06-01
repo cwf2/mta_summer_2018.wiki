@@ -18,3 +18,5 @@ In the background lurks **oral formulaic composition**, a process by which long 
 ### Method
 
 We're going to study this phenomenon using methods from the **Digital Humanities**. We're going to be analysing digital texts of the Latin poetry from the [Perseus Digital Library](https://scaife.perseus.org), using the [Classical Languages Toolkit](http://cltk.org) and [Gensim](https://radimrehurek.com/gensim/index.html).
+
+These tools should help us model some of the complex statistical relationships between words that, taken together, create paragraph-level patterns such as type scenes. In particular, we want to explore whether we can use **word embeddings** to represent the scenes of a Latin poem in a useful way. Then we'll experiment with different ways of **clustering** the scenes to see how well we can match the ways in which human readers classify the scenes.
