@@ -1,4 +1,4 @@
-⚠️ TODO: Currently in no particular order
+⚠️ TODO: Currently in no particular order ⚠️
 
 ## Latin Intertextuality
 
