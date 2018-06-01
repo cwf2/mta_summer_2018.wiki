@@ -4,7 +4,7 @@ This continues earlier work by Damien Nelis, Neil Coffee, Chris Forstall, and La
 
   - [**type-scenes-jdmdh**](https://github.com/cwf2/type-scenes-jdmdh)
 
-    *GitHub repo with latest version of project code (in R)*
+    *GitHub repo with latest version of project code (in R).*
 
   - Nelis, D., Forstall, C.W. and Galli Milić, L. (2017) [Intertextuality and Narrative Context: Digital Narratology?](https://hal.archives-ouvertes.fr/hal-01480773) 
 
