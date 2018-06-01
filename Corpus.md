@@ -2,7 +2,7 @@ These are the texts we're using:
 
 |Author | Title | Date (ca.) | CTS URN | Text | Translation|
 |-------|-------|----------------|---------|------|------------|
-|Homer  | Iliad | 800 BCE | urn:cts:greekLit:tlg0012.tlg001 | [Greek](https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:1.1-1.30/) | [English](https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0012.tlg001.perseus-eng3:1.1-1.130/) |
+|Homer  | Iliad | 750 BCE | urn:cts:greekLit:tlg0012.tlg001 | [Greek](https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:1.1-1.30/) | [English](https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0012.tlg001.perseus-eng3:1.1-1.130/) |
 | Homer | Odyssey | 750 BCE | urn:cts:greekLit:tlg0012.tlg002 | [Greek](https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:1.1-1.30/) | [English](https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0012.tlg001.perseus-eng3:1.1-1.130/) |
 | Apollonius | Argonautica | 250 BCE | urn:cts:greekLit:tlg0001.tlg001 | [Greek](https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0001.tlg001.perseus-grc2:1.1-1.30/) | [English](http://www.theoi.com/Text/ApolloniusRhodius1.html) |
 | Vergil | Aeneid | 19 BCE | urn:cts:latinLit:phi0690.phi003 | [Latin](https://scaife.perseus.org/reader/urn:cts:latinLit:phi0690.phi003.perseus-lat2:1.1-1.30/) | [English](https://scaife.perseus.org/reader/urn:cts:latinLit:phi0690.phi003.perseus-eng2:1.1-1.50/) |
