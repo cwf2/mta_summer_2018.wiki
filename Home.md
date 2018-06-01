@@ -1,5 +1,3 @@
-# Summer Work on Typical Scenes in Classical Epic
-
 Welcome! This repository collects documents, data and code for work on typical scenes in Classical Epic poetry, done over Summer 2018 at Mount Allison University.
 
 ## Overview
