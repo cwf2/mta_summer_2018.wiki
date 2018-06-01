@@ -11,3 +11,5 @@
 - [Gensim: Tutorial](https://radimrehurek.com/gensim/tutorial.html)
 
 - Shperber, G. (2017) [A gentle introduction to Doc2Vec](https://medium.com/scaleabout/a-gentle-introduction-to-doc2vec-db3e8c0cce5e).
+
+- [CLTK Tutorials](https://github.com/cltk/tutorials)
