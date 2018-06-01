@@ -13,8 +13,8 @@ Our theoretical approach is based on two big concepts: one in the foreground and
 
 In the fore: **intertextuality**, the tendency of texts to refer to one another. Intertextuality is important because we assume that the similarity of type scenes is the manifestation of some kind of relationship between the texts. 
 
-In the background lurks **oral formulaic composition**: a process by which long poems can be composed without writing. This is important because our Latin Epic type scenes have a strong relationship to Homer, who composed in this way. It's in the background because the authors we're reading were highly literate, and did not use oral formulaic composition themselves.
+In the background lurks **oral formulaic composition**, a process by which long poems can be composed without writing. This is important because our Latin Epic type scenes have a strong relationship to Homer, who composed in this way. It's in the background because the authors we're reading were highly literate, and did not use oral formulaic composition themselves.
 
 ### Method
 
-We're going to study this phenomenon using methods from the **Digital Humanities**. 
+We're going to study this phenomenon using methods from the **Digital Humanities**. We're going to be analysing digital texts of the Latin poetry from the [Perseus Digital Library](https://scaife.perseus.org), using the [Classical Languages Toolkit](http://cltk.org) and [Gensim](https://radimrehurek.com/gensim/index.html).
