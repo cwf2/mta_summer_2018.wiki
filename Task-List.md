@@ -47,3 +47,14 @@ We'll use **CLTK** not only for looking up lemmata, but also for Latin-aware tok
 👉🏻 **Write a new function** that takes a paragraph of Latin text as a single string, and returns a list of lemmata.
 
  - use the example at https://github.com/cltk/tutorials/blob/master/4%20Lemmatization.ipynb
+
+## Task 4: Create document-term matrix
+
+**Goal**: Represent the entire corpus as a matrix of term frequencies per sample
+
+We're going to count the number of occurrences of each lemma in each sample, then create a gigantic *matrix*, or table, in which each row is a sample, and each column is a lemma. The value for a given row, column will be the frequency of that lemma in that sample. Most of the cells in this table will be empty, because most words in the corpus don't occur in any given paragraph.
+
+We'll use **Gensim** to do the math for us.
+
+`#TODO`
+👉🏻 **Work through the Gensim tutorial, “Corpora and Vector Spaces,” at https://radimrehurek.com/gensim/tut1.html
