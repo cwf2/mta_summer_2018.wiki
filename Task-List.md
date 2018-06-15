@@ -17,36 +17,46 @@ One way to ensure that our texts correspond to editions citable by CTS is to dow
 
 The locally saved texts are lists of `[loc, verse]` pairs, where `loc` stores the human-readable locus and `verse` contains the Latin text of the verse line.
 
-## Task 2: Divide into samples
+## Task 2: Segment and lemmatize using CLTK
+
+**Goal**: Turn each line, currently a string, into a list of lemmata.
+
+The locally-saved files are lists of lists, each inner list containing **locus** and **verse** for a given line. We want to create new files that transform each line into a list of lemmata. 
+
+> Eventually, we're going use word frequencies to characterize our passages of interest, but we have to take into  account that Latin is a highly-inflected language.
+> - We want e.g. *arma* and *armorum* to be tallied together under the lemma *arma*. 
+>
+> We'll use **CLTK** not only for looking up lemmata, but also for Latin-aware token segmentation:
+> - *-que* is a separate word
+> - equivalence of j/v
+> - etc.
+>
+>  Use the example at https://github.com/cltk/tutorials/blob/master/4%20Lemmatization.ipynb as your model.
+
+`#TODO`
+👉🏻 **Write a new function** that takes `infile` and `outfile` as its arguments. It should then:
+- Read the JSON stored in `infile`.
+- For each verse line:
+   - lowercase
+   - tokenize
+   - lemmatize
+   - remove non-word tokens
+- Now save the results in JSON format to `outfile`.
+
+## Task 3: Divide into samples
 
 **Goal**: Turn a list of individual lines in to a list of *n*-line samples.
 
-The locally-saved files are lists of lists, each inner list containing **locus** and **verse** for a given line. We want to produce from this a list of *samples*, each being a string of a fixed number of contiguous lines. 
+The locally-saved files are lists of lines (each line comprising **locus** tag and a further list of **lemmata**). We want to produce from this a list of *samples*, each being a concatenation of lemmata from a fixed number of contiguous lines. 
 
 `#TODO`
 👉🏻 **Write a new function** that takes `file`, `sample_size` and `offset` as parameters:
-- It should read the JSON stored in `file`, and produce samples of `sample_size` contiguous lines
-- The first full sample should begin after `offset` lines from the start of the poem
-- Any poem-initial or -final “stub” samples should be included
+- It should read the JSON stored in `file`, and produce samples of `sample_size` contiguous lines.
+- Each sample should be a list of lemmata, concatenating the lemmata for each of the included lines.
+- The first full sample should begin after `offset` lines from the start of the poem.
+- Any poem-initial or -final “stub” samples should be included.
 
 We're going to experiment with a number of different sampling regimes, varying `sample_size` and `offset` to see how the results change.
-
-## Task 3: Segment and lemmatize the samples
-
-**Goal**: Transform each sample from a paragraph-sized string to a list of dictionary headwords.
-
-We're going to characterize each sample by its word frequencies, but we have to take into account that Latin is a highly-inflected language.
- - We want e.g. *arma* and *armorum* to be tallied together under the lemma *arma*. 
-
-We'll use **CLTK** not only for looking up lemmata, but also for Latin-aware token segmentation:
- - *-que* is a separate word
- - equivalence of j/v
- - etc.
-
-`#TODO`
-👉🏻 **Write a new function** that takes a paragraph of Latin text as a single string, and returns a list of lemmata.
-
- - use the example at https://github.com/cltk/tutorials/blob/master/4%20Lemmatization.ipynb
 
 ## Task 4: Create document-term matrix
 
