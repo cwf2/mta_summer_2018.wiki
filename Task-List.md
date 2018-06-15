@@ -30,8 +30,6 @@ The locally-saved files are lists of lists, each inner list containing **locus**
 > - *-que* is a separate word
 > - equivalence of j/v
 > - etc.
->
->  Use the example at https://github.com/cltk/tutorials/blob/master/4%20Lemmatization.ipynb as your model.
 
 `#TODO`
 👉🏻 **Write a new function** that takes `infile` and `outfile` as its arguments. It should then:
@@ -41,6 +39,7 @@ The locally-saved files are lists of lists, each inner list containing **locus**
    - tokenize
    - lemmatize
    - remove non-word tokens
+- Use the example at https://github.com/cltk/tutorials/blob/master/4%20Lemmatization.ipynb as your model.
 - Now save the results in JSON format to `outfile`.
 
 ## Task 3: Divide into samples
