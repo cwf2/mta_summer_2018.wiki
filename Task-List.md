@@ -29,9 +29,8 @@ By the end of the day on Friday, I want to be able to visualize authorial differ
 
      # when everything looks good, push to `origin` (your GitHub repo) 
      git push origin master
-
-     # finally, browse to your repo at https://github.com and file a **pull request**
      ```
+   - Finally, browse to your repo on https://github.com and file a **pull request** 
 
 - Refactor and finesse 
    - try to streamline data-download, normalization, tokenization, lemmatization
