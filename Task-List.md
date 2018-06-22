@@ -1,26 +1,30 @@
-## Preliminaries
+## Week Three
 
-- Go through the tutorials at https://github.com/cltk/tutorials and do as much as you can
-- make note of any problems so we can address them
-- install any necessary packages
-- play around and get used to working with Latin (and maybe Greek) in Spyder
+### Goals
+By the end of the day on Friday, I want to be able to visualize authorial differences. We should see good separation by author in step 9.
 
-## Task 1: Get the texts
+### Tasks
+- Integrate Alex's sampling code into master
+   - try to streamline data-download, normalization, tokenization, lemmatization
+   - cache processed texts somewhere rational
+   - add minimal cli frontend to sampling script so `sample_size`, `offset` can be passed as args
+- Add Chris' work on visualization
+   - figure out what to do with resulting images
+      - i.e. various matplotlib backends for ipython vs. spitting out png...?
+- **Update**: bugcheck Perseus XML parsing
+   - what's weird about Valerius Flaccus?
 
-**Goal**: Make a local repository of standard texts for our corpus.
+***
 
-One way to ensure that our texts correspond to editions citable by CTS is to download them from a CTS server. The script `bin/get_texts.py` is designed to download the texts from Perseus and save local copies in a simplified structure as JSON.
+## Week Two
 
- - We're using **MyCapytain** to talk to the CTS API.
- - The CTS URNS are read from `conf/corpus.json`
- - The remote server address and local path for the saved texts are read from `bin/mta_summer_2018.py`
+### Goals
+1. Turn each line, currently a string, into a list of lemmata.
+2. Turn a list of individual lines in to a list of *n*-line samples.
 
-The locally saved texts are lists of `[loc, verse]` pairs, where `loc` stores the human-readable locus and `verse` contains the Latin text of the verse line.
+### Tasks
 
-## Task 2: Segment and lemmatize using CLTK
-
-**Goal**: Turn each line, currently a string, into a list of lemmata.
-
+#### Segment and lemmatize using CLTK
 The locally-saved files are lists of lists, each inner list containing **locus** and **verse** for a given line. We want to create new files that transform each line into a list of lemmata. 
 
 > Eventually, we're going use word frequencies to characterize our passages of interest, but we have to take into  account that Latin is a highly-inflected language.
@@ -42,9 +46,7 @@ The locally-saved files are lists of lists, each inner list containing **locus**
 - Use the example at https://github.com/cltk/tutorials/blob/master/4%20Lemmatization.ipynb as your model.
 - Now save the results in JSON format to `outfile`.
 
-## Task 3: Divide into samples
-
-**Goal**: Turn a list of individual lines in to a list of *n*-line samples.
+#### Divide into samples
 
 The locally-saved files are lists of lines (each line comprising **locus** tag and a further list of **lemmata**). We want to produce from this a list of *samples*, each being a concatenation of lemmata from a fixed number of contiguous lines. 
 
@@ -67,3 +69,26 @@ We'll use **Gensim** to do the math for us.
 
 `#TODO`
 👉🏻 **Work through the Gensim tutorial, “Corpora and Vector Spaces,” at https://radimrehurek.com/gensim/tut1.html
+
+***
+
+## Week 1
+
+### Preliminaries
+
+- Go through the tutorials at https://github.com/cltk/tutorials and do as much as you can
+- make note of any problems so we can address them
+- install any necessary packages
+- play around and get used to working with Latin (and maybe Greek) in Spyder
+
+### Task 1: Get the texts
+
+**Goal**: Make a local repository of standard texts for our corpus.
+
+One way to ensure that our texts correspond to editions citable by CTS is to download them from a CTS server. The script `bin/get_texts.py` is designed to download the texts from Perseus and save local copies in a simplified structure as JSON.
+
+ - We're using **MyCapytain** to talk to the CTS API.
+ - The CTS URNS are read from `conf/corpus.json`
+ - The remote server address and local path for the saved texts are read from `bin/mta_summer_2018.py`
+
+The locally saved texts are lists of `[loc, verse]` pairs, where `loc` stores the human-readable locus and `verse` contains the Latin text of the verse line.
