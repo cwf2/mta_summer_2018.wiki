@@ -5,6 +5,35 @@ By the end of the day on Friday, I want to be able to visualize authorial differ
 
 ### Tasks
 - Integrate Alex's sampling code into master
+
+   - Remember the basic **git workflow**
+
+     ```bash
+     # show all locally modified files
+     git status
+
+     # pick and choose files to add to the next snapshot
+     git add bin/my_script.py
+     git add conf/some_other_file.json
+
+     # confirm that the right files are *staged* before you commit
+     git status
+
+     # take the snapshot, add a useful description
+     git commit -m "message in imperative mood: e.g., refactor lemmatization code"
+
+     # pull any new changes from `origin` and `upstream`
+     #  - if necessary, resolve conflicts locally
+     git pull origin master
+     git pull upstream master
+
+     # when everything looks good, push to `origin` (your GitHub repo) 
+     git push origin master
+
+     # finally, browse to your repo at https://github.com and file a **pull request**
+     ```
+
+- Refactor and finesse 
    - try to streamline data-download, normalization, tokenization, lemmatization
    - cache processed texts somewhere rational
    - add minimal cli frontend to sampling script so `sample_size`, `offset` can be passed as args
