@@ -10,8 +10,8 @@ This is a general outline of the steps we want to take in processing our data. W
 ### 3. Feature extraction I
 - tokenize with CLTK WordTokenizer
 - lemmatize 
-   - for now, with CLTK LemmaReplacer
-   - `#TODO` compare alternative lemmatizers
+   - initially with CLTK LemmaReplacer
+   - `#TODO`: compare alternative lemmatizers
       - James' port of the Tesserae lemmatizer (cltk.semantics.latin.lookup)
       - Patrick's backoff lemmatizer (cltk.lemmatize.latin.backoff)
 - further orthographic standardization:
@@ -21,7 +21,7 @@ This is a general outline of the steps we want to take in processing our data. W
 ### 4. Feature selection
 - get corpus-wide word counts, store locally
 - extract list of hapax legomena (for stoplist)
-- additional stoplist:
+- `#TODO`: additional stoplists
   - extract CLTK stoplist 
   - *or* make our own using *N* MFWs
 - save combined stop list locally
@@ -38,7 +38,7 @@ This is a general outline of the steps we want to take in processing our data. W
    - author's name
    - sample_size
    - offset
-- check the distribution of sample sizes in lemmata
+- `#TODO`: check the distribution of sample sizes in lemmata
    - consider pruning outliers, esp. small samples
 
 ### 7. Create vector model
@@ -51,14 +51,11 @@ This is a general outline of the steps we want to take in processing our data. W
 - convert Gensim corpus to NumPy matrix
 - use scikit-learn (sklearn.decomposition.PCA) to extract first *N* principal components from 
 the matrix
-#### Try other options using Gensim
-- LSI (`TODO`)
-- LDA (`TODO`)
-- Doc2Vec (`TODO`)
+#### `#TODO`: using Gensim
+- LSI
+- LDA
+- Doc2Vec
 
 ### 9. Visualization
 - plot first two principal components using matplotlib
 - show each sample as a point, coloured according to author name
-
-## Goals for Week 3
-By the end of the day on Friday, I want to be able to visualize authorial differences. We should see good separation by author in step 9.
