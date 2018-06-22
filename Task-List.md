@@ -1,7 +1,7 @@
 ## Week Three
 
 ### Goals
-By the end of the day on Friday, I want to be able to visualize authorial differences. We should see good separation by author in step 9.
+By the end of the day on Friday, I want to be able to visualize authorial differences. We should see good separation by author in [step 9](https://github.com/cwf2/mta_summer_2018/wiki/Pipeline#9-visualization) of the [[Pipeline]].
 
 ### Tasks
 - Integrate Alex's sampling code into master
