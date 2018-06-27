@@ -5,7 +5,7 @@ By the end of this week, I want the pipeline working smoothly up through the sam
   - plotting
 
 Ideally, those placeholders will be at least minimally-functioning.
-We need to compare the results we're getting from the results of [cwf2/type-scenes-jdmdh], and if they seem to be radically different, double-check that the steps are the same.
+We need to compare the results we're getting from the results of [cwf2/type-scenes-jdmdh](https://github.com/cwf2/type-scenes-jdmdh), and if they seem to be radically different, double-check that the steps are the same.
 
 ### Tasks
 1. Get pipeline working smoothly (Alex)
