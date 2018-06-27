@@ -6,7 +6,6 @@ sudo apt-get install -y \
     virtualenv
     gcc
     python3-dev
-    python3-tk
 ```
 
 Clone the repo
