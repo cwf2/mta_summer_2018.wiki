@@ -13,7 +13,7 @@ We need to compare the results we're getting from the results of [cwf2/type-scen
    - Add [`requirements.txt`](https://pip.readthedocs.io/en/1.1/requirements.html)
    - Add detailed instructions to `README`
    - Test a clean install ([vagrant](https://www.vagrantup.com)? [venv](https://docs.python.org/3/tutorial/venv.html)? both?)
-2. Compare with old results from [cwf2/type-scenes-jdmdh] (Dr. Forstall?)
+2. Compare with old results from [cwf2/type-scenes-jdmdh](https://github.com/cwf2/type-scenes-jdmdh) (Dr. Forstall?)
    - go back over the R code and write out the steps
    - esp. look at R-based feature extraction
 3. Explore systematic sampling across offsets, sizes (Alex?)
