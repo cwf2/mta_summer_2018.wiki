@@ -22,8 +22,11 @@ We need to compare the results we're getting from the results of [cwf2/type-scen
       - write a wrapper script to call `sample.py` with a series of different params 
 4. Try different feature sets (Dr. Forstall)
    - unlemmatized tokens
-   - TFIDF weights
-   - LSI
+   - additional [Gensim transformations](https://radimrehurek.com/gensim/tut2.html)
+      - TFIDF weights
+      - LSI
+      - doc2vec?
+   - CLTK-based?
 5. First crack at clustering...?
    - apply k-means with `k` = number of authors
    - figure out how to compare results of clustering w/ ground-truth
