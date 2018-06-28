@@ -2,10 +2,7 @@
 
 Install apt packages
 ```bash
-sudo apt-get install -y \
-    virtualenv
-    gcc
-    python3-dev
+sudo apt-get install -y gcc python3-dev python3-venv
 ```
 
 Clone the repo
@@ -14,7 +11,7 @@ git clone https://github.com/cwf2/mta_summer_2018
 cd mta_summer_2018
 ```
 
-Install Python packages (using virtualenv)
+Install Python packages (using venv)
 ```bash
 virtualenv -p python3 env
 . env/bin/activate
