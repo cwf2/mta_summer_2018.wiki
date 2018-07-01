@@ -1,3 +1,51 @@
+## Week Five (Canada Day Holiday)
+
+### Goals
+
+- Figure out why our Python pipeline produces different results from the [earlier R pipeline](https://github.com/cwf2/type-scenes-jdmdh).
+
+- Start building training dataset.
+
+### Tasks
+
+Manually compare lemmata from the two experiments (Alex)
+
+ - I've exported the first 100 lines of each poem from both projects. I'll email them to you; you can also access them through either of the following links
+   - [raw text files](https://drive.google.com/drive/folders/1RCpt122-wSZVbPeREOLYbC3DHuCO6FAl?usp=sharing) via Google Drive
+   - [zipped folder](https://mountallison-my.sharepoint.com/:u:/g/personal/cforstall_mta_ca/ESBZfcpR_4dOmwYHGz0NmW4BSFmNPNymM10ZhE5T4iUnpA)
+ - Format:
+   - Each file gives comma-separated lemmata, line by line
+   - lines are numbered for easier spotting of surplus/missing lines
+ - Compare each author (e.g. `lucan_r.txt` and `lucan_py.txt`)
+   - we expect small differences in the lemmatization, but look for...
+   - significant patterns in the differences between the two programs
+   - large discrepancies in number of lemmata
+   - weird lemmata or obvious mistakes in lemmatization 
+
+Skim through the epics and record type scene locations (Alex)
+
+- Skim the epics, noting occurrences of just one or two given scene types
+   - I suggest working with banquet scenes; they should be easy to spot
+   - You might want to include (or treat separately) sacrifices, since they often involve eating
+- Record the following, (e.g. in a spreadsheet or text file, or your notebook if you prefer)
+   - author
+   - location (line number if available, otherwise page number in specific edition)
+      - scene start
+      - scene end
+   - how sure you are of the classification
+      - maybe use a 1-5 scale
+      - or just 'sure' and 'maybe' if that's easier
+   - (brief) note on what's happening
+      - e.g. “feasting at Dido's palace,” “oxen of the sun,” “Thyestes' banquet”, etc.
+- You can see an example here
+   - [Tempests and Battles](https://docs.google.com/spreadsheets/d/1wP2_EJmA4Nz0MtR1dJYuQOt6xfnsEwRfSjExLz_yztA/edit?usp=sharing) via Google Sheets
+   - it's in French, but pretty easy to parse
+   - aim to add notes to each entry, if possible -- the example is a bit spotty with notes
+
+***
+
+## Week Four
+
 ### Goals
 By the end of this week, I want the pipeline working smoothly up through the sampling stage, with placeholders for remaining steps:
   - dimensionality reduction
