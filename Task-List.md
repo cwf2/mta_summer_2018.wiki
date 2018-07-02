@@ -25,7 +25,7 @@ Manually compare lemmata from the two experiments (Alex)
 Skim through the epics and record type scene locations (Alex)
 
 - Skim the epics, noting occurrences of just one or two given scene types
-   - I suggest working with banquet scenes; they should be easy to spot
+   - I suggest working with dining scenes; they should be easy to spot
    - You might want to include (or treat separately) sacrifices, since they often involve eating
 - Record the following, (e.g. in a spreadsheet or text file, or your notebook if you prefer)
    - author
