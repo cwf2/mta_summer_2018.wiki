@@ -34,5 +34,7 @@ bin/sample.py
 
 ## On Raspbian
 
-needed `pip install wheel`
-also `sudo apt install libatlas-base-dev`
+needed ```bash
+pip install wheel
+sudo apt install libatlas-base-dev
+```
