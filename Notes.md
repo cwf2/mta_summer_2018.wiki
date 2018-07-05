@@ -2,7 +2,8 @@
 
 Install apt packages
 ```bash
-sudo apt-get install -y gcc python3-dev python3-venv
+sudo apt update
+sudo apt install -y gcc python3-dev python3-venv
 ```
 
 Clone the repo
