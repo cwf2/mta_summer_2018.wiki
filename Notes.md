@@ -34,7 +34,9 @@ bin/sample.py
 
 ## On Raspbian
 
-needed ```bash
+In addition to above, also required:
+
+```bash
 pip install wheel
 sudo apt install libatlas-base-dev
 ```
