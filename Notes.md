@@ -14,7 +14,7 @@ cd mta_summer_2018
 
 Install Python packages (using venv)
 ```bash
-virtualenv -p python3 env
+python3 -m venv env
 . env/bin/activate
 pip install cltk MyCapytain gensim sklearn matplotlib
 ```
