@@ -31,3 +31,8 @@ Main pipeline
 bin/lemmatize.py
 bin/sample.py
 ```
+
+## On Raspbian
+
+needed `pip install wheel`
+also `sudo apt install libatlas-base-dev`
