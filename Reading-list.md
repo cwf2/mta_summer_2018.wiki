@@ -20,4 +20,6 @@
 
 ## Data Science with Python and R
 
+ - [Numpy Quickstart Tutorial](https://docs.scipy.org/doc/numpy/user/quickstart.html)
+
  - [Numpy for R Users](http://mathesaurus.sourceforge.net/r-numpy.html)
