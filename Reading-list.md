@@ -17,3 +17,7 @@
 - [CLTK Tutorials](https://github.com/cltk/tutorials)
 
 - Burns, P. [Getting Started with Python/CLTK for Historical Languages](https://diyclassics.github.io/getting-started-with-cltk/)
+
+## Data Science with Python and R
+
+ - [Numpy for R Users](http://mathesaurus.sourceforge.net/r-numpy.html)
