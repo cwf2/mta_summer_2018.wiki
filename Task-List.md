@@ -8,15 +8,16 @@ Explore finer-grained scene-plotting by exploiting multiple offsets.
 
 1. Make the graphing functions easier to use (Dr. Forstall)
 
-  - Ideally, we want to be able to produce various graphs interactively, in iPython / Spyder.
-  - It would also be nice to script batch runs, e.g. over a range of offsets.
+   - Ideally, we want to be able to produce various graphs interactively, in iPython / Spyder.
+   - It would also be nice to script batch runs, e.g. over a range of offsets.
 
 2. Examine a sliding window of 30 consecutive lines over the course of a single scene (Alex)
 
-  - When does a difference of 5 lines make the sample position jump rapidly around the graph?
-  - When, on the other hand, do a series of samples fall close together on the graph?
-  - As the scene begins, develops, ends, how does the location change on the graph?
-    - What kind of thematic material do we find in the neighbourhood of each section?
+   - When does a difference of 5 lines make the sample position jump rapidly around the graph?
+   - When, on the other hand, do a series of samples fall close together on the graph?
+   - As the scene begins, develops, ends, how does the location change on the graph?
+   - What other thematic material do we find in a given neighbourhood?
+
 
 ## Weeks Six and Seven
 
