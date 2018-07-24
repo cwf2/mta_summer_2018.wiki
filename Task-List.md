@@ -1,3 +1,27 @@
+## Week Eight
+
+### Goals 
+
+Explore finer-grained scene-plotting by exploiting multiple offsets.
+
+### Tasks
+
+1. Make the graphing functions easier to use (Dr. Forstall)
+
+  - Ideally, we want to be able to produce various graphs interactively, in iPython / Spyder.
+  - It would also be nice to script batch runs, e.g. over a range of offsets.
+
+2. Examine a sliding window of 30 consecutive lines over the course of a single scene (Alex)
+
+  - When does a difference of 5 lines make the sample position jump rapidly around the graph?
+  - When, on the other hand, do a series of samples fall close together on the graph?
+  - As the scene begins, develops, ends, how does the location change on the graph?
+    - What kind of thematic material do we find in the neighbourhood of each section?
+
+## Weeks Six and Seven
+
+- Fill in later
+
 ## Week Five (Canada Day Holiday)
 
 ### Goals
