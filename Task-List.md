@@ -1,3 +1,11 @@
+## Week Nine
+
+Continue to use fine-grained sampling to explore specific passages.
+
+### Dr. Forstall – Battle of Pharsalus
+
+### Alex – Dream sequences (?)
+
 ## Week Eight
 
 ### Goals 
