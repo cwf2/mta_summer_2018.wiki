@@ -7,7 +7,7 @@ Continue to use fine-grained sampling to explore specific passages.
 <img src="https://raw.githubusercontent.com/cwf2/mta_summer_2018/master/plot/lucan_pharsalia.gif" width="400">
 <ul>
 <li><a href="https://raw.githubusercontent.com/cwf2/mta_summer_2018/master/plot/lucan_pharsalia.gif">animated gif</a></li>
-<li><a href="https://raw.githubusercontent.com/cwf2/mta_summer_2018/master/plot/lucan_pharsalia.pdf">animated pdf</a></li>
+<li><a href="https://raw.githubusercontent.com/cwf2/mta_summer_2018/master/plot/lucan_pharsalia.pdf">plain pdf</a></li>
 </ul>
 
 ### Dream sequences? (Alex)
