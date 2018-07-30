@@ -2,11 +2,15 @@
 
 Continue to use fine-grained sampling to explore specific passages.
 
-### Dr. Forstall – Battle of Pharsalus
+### Battle of Pharsalus (Dr. Forstall)
 
 <img src="https://raw.githubusercontent.com/cwf2/mta_summer_2018/master/plot/lucan_pharsalia.gif" width="400">
+<ul>
+<li><a href="https://raw.githubusercontent.com/cwf2/mta_summer_2018/master/plot/lucan_pharsalia.gif">animated gif</a></li>
+<li><a href="https://raw.githubusercontent.com/cwf2/mta_summer_2018/master/plot/lucan_pharsalia.pdf">animated pdf</a></li>
+</ul>
 
-### Alex – Dream sequences (?)
+### Dream sequences? (Alex)
 
 ## Week Eight
 
