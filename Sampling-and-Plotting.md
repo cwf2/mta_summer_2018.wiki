@@ -106,6 +106,8 @@ Besides `plotAuthor`, there are a couple of other methods provided by the `Trial
 
 Here are the plotting methods available for a given trial:
 
+* * *
+
 #### plotAuthor(<var>auth</var> [options])
 
 Produce a plot for a single author, by default labelling all samples by their first lines. This gets pretty crowded for trials where the <var>STEP</var> parameter is small. 
@@ -142,6 +144,14 @@ Options
 </tbody>
 </table>
 
+Example
+
+```python
+fig = trial.plotAuthor('silius_italicus')
+```
+
+* * *
+
 #### plotTestPassages(<var>filename</var> [options])
 
 This method is used to graph specific passages that you've already identified and labelled as belonging to particular categories, like type scenes. Requires a text file containing a list of passages to plot, in which each row represents one passage, with four whitespace-separated columns: 
@@ -173,6 +183,15 @@ Options
 </tr>
 </tbody>
 </table>
+
+Example
+
+```python
+fig = trial.plotTestPassages('conf/bench/battles.txt')
+```
+
+
+* * *
 
 #### tracePassage(<var>author</var>, <var>loc_start</var>, <var>loc_stop</var> [options])
 
@@ -211,3 +230,9 @@ Options
 </tr>
 </tbody>
 </table>
+
+Example
+
+```python
+fig = trial.tracePassage('vergil', '11.620', '11.650')
+```
