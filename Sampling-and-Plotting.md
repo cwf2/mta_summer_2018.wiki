@@ -147,7 +147,7 @@ Arguments
 <tbody>
 <tr>
 <td valign="top"><var>filename</var></td>
-<td>Path to a text file containing a list of passages to plot. Each row represents one passage, with four whitespace-separated columns: <samp><var>AUTHOR</var>   <var>LOC_START</var>   <var>LOC_STOP</var>    <var>CATEGORY</var><samp>. The second and third columns give the first and last lines, respectively, in the format <samp><var>BOOK</var>.<var>LINE</var></samp>. The fourth column gives a scene category label, like <samp>banquet</samp> or <samp>battle</samp>. See the files in <code>conf/bench/</code> for example data.</td>
+<td>Path to a text file containing a list of passages to plot. Each row represents one passage, with four whitespace-separated columns: <samp><var>AUTHOR</var>   <var>LOC_START</var>   <var>LOC_STOP</var>    <var>CATEGORY</var></samp>. The second and third columns give the first and last lines, respectively, in the format <samp><var>BOOK</var>.<var>LINE</var></samp>. The fourth column gives a scene category label, like <samp>banquet</samp> or <samp>battle</samp>. See the files in <code>conf/bench/</code> for example data.</td>
 </tr>
 </tbody>
 </table>
@@ -192,7 +192,7 @@ Options
 <tbody>
 <tr>
 <td valign="top"><var>anim</var></td>
-<td>Set to <code>True<code> to produce an animated gif instead of a normal figure. Probably won't work unless you have ImageMagick installed.</td>
+<td>Set to <code>True</code> to produce an animated gif instead of a normal figure. Probably won't work unless you have ImageMagick installed.</td>
 </tr>
 </tbody>
 </table>
