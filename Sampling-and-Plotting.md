@@ -84,3 +84,20 @@ General outline for interactive use:
 
 Here's a concrete example using Spyder's console:
 
+```python
+# Note: assumes you've already run `bin/sample.py --step 5`,
+#       so that the data for `lemmata-30-5-0` already exists 
+#       on your computer.
+
+# import the plotting methods
+from bin import plot
+
+# load the data
+trial = plot.Trial('lemmata-30-5-0')
+
+# create a single-author graph
+fig = trial.plotAuthor('vergil')
+
+# save to a file
+fig.savefig('vergil-closeup.pdf')
+```
