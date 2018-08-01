@@ -71,3 +71,16 @@ Additional options:
 </tr>
 </tbody>
 </table>
+
+### Interactive plotting
+
+If you want to take a closer look at something in particular, additional plotting methods are available by importing `plot.py` as a module in an interactive session. You have to use a custom class called `Trial`, which creates a "handle" or "view" onto a given set of samples, based on the trial label.
+
+General outline for interactive use:
+
+ - import the `plot` module
+ - create an instance of the `Trial` class
+ - use that instance to generate your plots
+
+Here's a concrete example using Spyder's console:
+
