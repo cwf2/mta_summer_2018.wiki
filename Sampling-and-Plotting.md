@@ -101,3 +101,43 @@ fig = trial.plotAuthor('vergil')
 # save to a file
 fig.savefig('vergil-closeup.pdf')
 ```
+
+Besides `plotAuthor`, there are a couple of other methods provided by the `Trial` class. They all behave similarly—they must be called using a `Trial` object (you can reuse the same one as much as you want), and they return a figure (technically, an instance of `matplotlib.figure.Figure`). The figure is displayed automatically by Spyder, but you can also save it using the `savefig()` method as above. 
+
+Here are the plotting methods available for a given trial:
+
+#### plotAuthor(<var>auth</var>)
+
+Arguments
+
+<table>
+<col width="160"><col width="*">
+<thead><tr><th>argument</th><th>description</th></tr></thead>
+<tbody>
+<tr>
+<td><var>auth</var></td>
+<td>The author to plot.</td>
+</tr>
+</tbody>
+</table>
+
+Options
+
+<table>
+<col width="160"><col width="*">
+<thead><tr><th>option</th><th>description</th></tr></thead>
+<tbody>
+<tr>
+<td><var>marker</var></td>
+<td>Symbol to mark each sample on the graph. Default is <samp>''</samp>, i.e., no symbols. Use <samp>marker='o'</samp> to show filled-circles, or see <a href="https://matplotlib.org/api/markers_api.html">here</a> for further options.</td>
+</tr>
+<tr>
+<td><var>points</var></td>
+<td>Color for plotting symbols. Default is light grey, but you'll only see it if you set <var>marker</var>. You can use <a href="https://www.w3schools.com/colors/colors_hexadecimal.asp">HTML-style hex codes</a> (e.g. <samp>'#ff0000'</samp> is red, <samp>'#00ffff'</samp> is cyan, etc.), or see <a href="https://matplotlib.org/api/colors_api.html">here</a> for other options.</td>
+</tr>
+<tr>
+<td><var>text</var></td>
+<td>Color for the text of sample labels, as above.</td>
+</tr>
+</tbody>
+</table>
