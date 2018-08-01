@@ -187,7 +187,7 @@ Options
 Example
 
 ```python
-fig = trial.plotTestPassages('conf/bench/battles.txt')
+fig = trial.plotTestPassages('conf/bench/test_passages.txt')
 ```
 
 
