@@ -9,23 +9,23 @@ Run `sample.py` with the following parameters:
 <thead><tr><th>option</th><th>description</th></tr></thead>
 <tbody>
 <tr>
-<td><strong>--size</strong> <var>SIZE</var></td>
+<td valign="top"><strong>--size</strong> <var>SIZE</var></td>
 <td>Create samples of <var>SIZE</var> lines each. Default is <samp>30</samp>.</td>
 </tr>
 <tr>
-<td><strong>--offset</strong> <var>OFFSET</var></td>
+<td valign="top"><strong>--offset</strong> <var>OFFSET</var></td>
 <td>Skip <var>OFFSET</var> lines before the first sample. Default is <samp>0</samp>.</td>
 </tr>
 <tr>
-<td><strong>--step</strong> <var>STEP</var></td>
+<td valign="top"><strong>--step</strong> <var>STEP</var></td>
 <td>Move the sample window <var>STEP</var> lines each time. Default is <var>SIZE</var>, i.e., no overlap between samples.</td>
 </tr>
 <tr>
-<td><strong>--feature</strong> <var>FEATURE</var></td>
+<td valign="top"><strong>--feature</strong> <var>FEATURE</var></td>
 <td>The feature to sample. Default is <samp>lemmata</samp>, and shouldn't need to be changed.</td>
 </tr>
 <tr>
-<td><strong>--label</strong>  <var>LABEL</var></td>
+<td valign="top"><strong>--label</strong>  <var>LABEL</var></td>
 <td>A name for this trial, that we can use later to load it for plotting. Default is <samp><var>FEATURE</var>-<var>SIZE</var>-<var>STEP</var>-<var>OFFSET</var></samp>, e.g., <samp>lemmata-30-5-0</samp>.</td>
 </tr>
 </tbody>
@@ -58,15 +58,15 @@ Additional options:
 <thead><tr><th>option</th><th>description</th></tr></thead>
 <tbody>
 <tr>
-<td><strong>--title</strong> <var>TITLE</var></td>
+<td valign="top"><strong>--title</strong> <var>TITLE</var></td>
 <td>Title for the resulting graph. Default is <var>TRIAL</var>.</td>
 </tr>
 <tr>
-<td><strong>--out</strong> <var>FILE</var></td>
+<td valign="top"><strong>--out</strong> <var>FILE</var></td>
 <td>Filename for the output image. Default is <samp>plot/<var>TRIAL</var>.pdf</samp></td>
 </tr>
 <tr>
-<td><strong>--format<strong> <var>FMT</var></td>
+<td valign="top"><strong>--format<strong> <var>FMT</var></td>
 <td>File extension for the image file. Choices are <samp>pdf</samp> or <samp>png</samp>. Default is <samp>pdf</samp>. If <var>FILE</var> is given using the <strong>--out</strong> flag and ends with <samp>.pdf</samp> or <samp>.png</samp>, then <strong>--format</strong> is ignored.</td>
 </tr>
 </tbody>
@@ -106,16 +106,14 @@ Besides `plotAuthor`, there are a couple of other methods provided by the `Trial
 
 Here are the plotting methods available for a given trial:
 
-#### plotAuthor(<var>auth</var>)
-
+#### plotAuthor(<var>auth</var> [options])
 Arguments
 
 <table>
-<col width="160"><col width="*">
 <thead><tr><th>argument</th><th>description</th></tr></thead>
 <tbody>
 <tr>
-<td><var>auth</var></td>
+<td valign="top"><var>auth</var></td>
 <td>The author to plot.</td>
 </tr>
 </tbody>
@@ -124,20 +122,77 @@ Arguments
 Options
 
 <table>
-<col width="160"><col width="*">
 <thead><tr><th>option</th><th>description</th></tr></thead>
 <tbody>
 <tr>
-<td><var>marker</var></td>
+<td valign="top"><var>marker</var></td>
 <td>Symbol to mark each sample on the graph. Default is <samp>''</samp>, i.e., no symbols. Use <samp>marker='o'</samp> to show filled-circles, or see <a href="https://matplotlib.org/api/markers_api.html">here</a> for further options.</td>
 </tr>
 <tr>
-<td><var>points</var></td>
+<td valign="top"><var>points</var></td>
 <td>Color for plotting symbols. Default is light grey, but you'll only see it if you set <var>marker</var>. You can use <a href="https://www.w3schools.com/colors/colors_hexadecimal.asp">HTML-style hex codes</a> (e.g. <samp>'#ff0000'</samp> is red, <samp>'#00ffff'</samp> is cyan, etc.), or see <a href="https://matplotlib.org/api/colors_api.html">here</a> for other options.</td>
 </tr>
 <tr>
-<td><var>text</var></td>
+<td valign="top"><var>text</var></td>
 <td>Color for the text of sample labels, as above.</td>
+</tr>
+</tbody>
+</table>
+
+#### plotTestPassages(<var>filename</var> [options])
+Arguments
+
+<table>
+<thead><tr><th>argument</th><th>description</th></tr></thead>
+<tbody>
+<tr>
+<td valign="top"><var>filename</var></td>
+<td>Path to a text file containing a list of passages to plot. Each row represents one passage, with four whitespace-separated columns: <samp><var>AUTHOR</var>   <var>LOC_START</var>   <var>LOC_STOP</var>    <var>CATEGORY</var><samp>. The second and third columns give the first and last lines, respectively, in the format <samp><var>BOOK</var>.<var>LINE</var></samp>. The fourth column gives a scene category label, like <samp>banquet</samp> or <samp>battle</samp>. See the files in <code>conf/bench/</code> for example data.</td>
+</tr>
+</tbody>
+</table>
+
+Options
+
+<table>
+<thead><tr><th>option</th><th>description</th></tr></thead>
+<tbody>
+<tr>
+<td valign="top"><var>title</var></td>
+<td>A title for the graph.</td>
+</tr>
+</tbody>
+</table>
+
+#### tracePassage(<var>author</var>, <var>loc_start</var>, <var>loc_stop</var> [options])
+Arguments
+
+<table>
+<thead><tr><th>argument</th><th>description</th></tr></thead>
+<tbody>
+<tr>
+<td valign="top"><var>author</var></td>
+<td>The author in which the passage is located.</td>
+</tr>
+<tr>
+<td valign="top"><var>loc_start</var></td>
+<td>First line of the passage. Note: this must be a <strong>string</strong>, of the format <samp>'<var>BOOK</var>.<var>LINE</var>'.</td>
+</tr>
+<tr>
+<td valign="top"><var>loc_stop</var></td>
+<td>Last line of the passage. As above.</td>
+</tr>
+</tbody>
+</table>
+
+Options
+
+<table>
+<thead><tr><th>option</th><th>description</th></tr></thead>
+<tbody>
+<tr>
+<td valign="top"><var>anim</var></td>
+<td>Set to <code>True<code> to produce an animated gif instead of a normal figure. Probably won't work unless you have ImageMagick installed.</td>
 </tr>
 </tbody>
 </table>
