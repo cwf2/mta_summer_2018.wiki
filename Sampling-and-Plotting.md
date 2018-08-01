@@ -5,7 +5,7 @@ Here's the revised workflow that I've been using.
 Run `sample.py` with the following parameters:
 
 <table>
-<col width="20%"><col width="80%">
+<col width="160"><col width="*">
 <thead><tr><th>option</th><th>description</th></tr></thead>
 <tbody>
 <tr>
@@ -54,7 +54,7 @@ These will create a PDF plot in the `plot/` directory, e.g., `plot/lemmata-30-5-
 Additional options:
 
 <table>
-<col width="20%"><col width="80%">
+<col width="160"><col width="*">
 <thead><tr><th>option</th><th>description</th></tr></thead>
 <tbody>
 <tr>
