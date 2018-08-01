@@ -1,6 +1,6 @@
 ## Week Nine
 
-Continue to use fine-grained sampling to explore specific passages.
+Continue to use fine-grained sampling to explore specific passages. I've added some documentation on how to produce these figures under [Sampling and Plotting].
 
 ### Battle of Pharsalus (Dr. Forstall)
 
