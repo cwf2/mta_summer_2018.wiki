@@ -107,6 +107,9 @@ Besides `plotAuthor`, there are a couple of other methods provided by the `Trial
 Here are the plotting methods available for a given trial:
 
 #### plotAuthor(<var>auth</var> [options])
+
+Produce a plot for a single author, by default labelling all samples by their first lines. This gets pretty crowded for trials where the <var>STEP</var> parameter is small. 
+
 Arguments
 
 <table>
@@ -140,6 +143,13 @@ Options
 </table>
 
 #### plotTestPassages(<var>filename</var> [options])
+
+This method is used to graph specific passages that you've already identified and labelled as belonging to particular categories, like type scenes. Requires a text file containing a list of passages to plot, in which each row represents one passage, with four whitespace-separated columns: 
+
+<samp><var>AUTHOR</var>   <var>LOC_START</var>   <var>LOC_STOP</var>    <var>CATEGORY</var></samp>
+
+The second and third columns give the first and last lines, respectively, in the format <samp><var>BOOK</var>.<var>LINE</var></samp>. The fourth column gives a scene category label, like <samp>banquet</samp> or <samp>battle</samp>. See the files in <a href="https://github.com/cwf2/mta_summer_2018/tree/master/conf/bench"><code>conf/bench/</code></a> for example data.
+
 Arguments
 
 <table>
@@ -147,7 +157,7 @@ Arguments
 <tbody>
 <tr>
 <td valign="top"><var>filename</var></td>
-<td>Path to a text file containing a list of passages to plot. Each row represents one passage, with four whitespace-separated columns: <samp><var>AUTHOR</var>   <var>LOC_START</var>   <var>LOC_STOP</var>    <var>CATEGORY</var></samp>. The second and third columns give the first and last lines, respectively, in the format <samp><var>BOOK</var>.<var>LINE</var></samp>. The fourth column gives a scene category label, like <samp>banquet</samp> or <samp>battle</samp>. See the files in <code>conf/bench/</code> for example data.</td>
+<td>Path to a text file with passages to plot.</td>
 </tr>
 </tbody>
 </table>
@@ -165,6 +175,11 @@ Options
 </table>
 
 #### tracePassage(<var>author</var>, <var>loc_start</var>, <var>loc_stop</var> [options])
+
+This method produces a background showing all the samples in a given author in light grey, then overlays on top of this a small set of contiguous samples representing a specific passage. 
+
+Having used `plotAuthor()` to get an overview for a work, you can then pick out individual regions of interest using `tracePassage()`.
+
 Arguments
 
 <table>
